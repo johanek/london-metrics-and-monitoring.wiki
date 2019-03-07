@@ -24,7 +24,7 @@ If a participant engages in harassing behavior, the meetup organisers may take a
 
 If you are being harassed, notice that someone else is being harassed, or have any other concerns, please contact one of the organisers immediately.
 
-Brno Metrics and Monitoring Organisers
+London Metrics and Monitoring Organisers
 
 email: londonmetrics@fastmail.com
 
